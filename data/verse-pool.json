@@ -1,0 +1,178 @@
+{
+  "grief": [
+    { "surah": 2,  "ayah": 156 },
+    { "surah": 2,  "ayah": 286 },
+    { "surah": 3,  "ayah": 139 },
+    { "surah": 9,  "ayah": 51  },
+    { "surah": 13, "ayah": 28  },
+    { "surah": 39, "ayah": 53  },
+    { "surah": 57, "ayah": 23  },
+    { "surah": 94, "ayah": 5   },
+    { "surah": 94, "ayah": 6   }
+  ],
+  "anxiety": [
+    { "surah": 2,  "ayah": 153 },
+    { "surah": 2,  "ayah": 286 },
+    { "surah": 3,  "ayah": 173 },
+    { "surah": 9,  "ayah": 51  },
+    { "surah": 13, "ayah": 28  },
+    { "surah": 20, "ayah": 46  },
+    { "surah": 65, "ayah": 3   },
+    { "surah": 94, "ayah": 5   },
+    { "surah": 94, "ayah": 6   }
+  ],
+  "gratitude": [
+    { "surah": 2,  "ayah": 152 },
+    { "surah": 14, "ayah": 7   },
+    { "surah": 16, "ayah": 18  },
+    { "surah": 27, "ayah": 40  },
+    { "surah": 31, "ayah": 12  },
+    { "surah": 39, "ayah": 7   },
+    { "surah": 55, "ayah": 13  },
+    { "surah": 76, "ayah": 22  },
+    { "surah": 93, "ayah": 11  }
+  ],
+  "hope": [
+    { "surah": 3,  "ayah": 133 },
+    { "surah": 12, "ayah": 87  },
+    { "surah": 15, "ayah": 56  },
+    { "surah": 25, "ayah": 70  },
+    { "surah": 39, "ayah": 53  },
+    { "surah": 65, "ayah": 7   },
+    { "surah": 84, "ayah": 6   },
+    { "surah": 94, "ayah": 5   },
+    { "surah": 94, "ayah": 6   }
+  ],
+  "guidance": [
+    { "surah": 1,  "ayah": 6   },
+    { "surah": 2,  "ayah": 2   },
+    { "surah": 2,  "ayah": 186 },
+    { "surah": 6,  "ayah": 161 },
+    { "surah": 16, "ayah": 125 },
+    { "surah": 17, "ayah": 9   },
+    { "surah": 29, "ayah": 69  },
+    { "surah": 39, "ayah": 18  },
+    { "surah": 39, "ayah": 22  }
+  ],
+  "patience": [
+    { "surah": 2,  "ayah": 153 },
+    { "surah": 2,  "ayah": 155 },
+    { "surah": 2,  "ayah": 157 },
+    { "surah": 3,  "ayah": 200 },
+    { "surah": 11, "ayah": 115 },
+    { "surah": 16, "ayah": 96  },
+    { "surah": 39, "ayah": 10  },
+    { "surah": 46, "ayah": 35  },
+    { "surah": 103, "ayah": 3  }
+  ],
+  "forgiveness": [
+    { "surah": 2,  "ayah": 222 },
+    { "surah": 3,  "ayah": 135 },
+    { "surah": 4,  "ayah": 110 },
+    { "surah": 11, "ayah": 3   },
+    { "surah": 11, "ayah": 90  },
+    { "surah": 25, "ayah": 70  },
+    { "surah": 39, "ayah": 53  },
+    { "surah": 66, "ayah": 8   },
+    { "surah": 73, "ayah": 20  }
+  ],
+  "love": [
+    { "surah": 2,  "ayah": 165 },
+    { "surah": 2,  "ayah": 222 },
+    { "surah": 3,  "ayah": 31  },
+    { "surah": 5,  "ayah": 54  },
+    { "surah": 11, "ayah": 90  },
+    { "surah": 19, "ayah": 96  },
+    { "surah": 30, "ayah": 21  },
+    { "surah": 85, "ayah": 14  },
+    { "surah": 89, "ayah": 28  }
+  ],
+  "trust": [
+    { "surah": 3,  "ayah": 173 },
+    { "surah": 4,  "ayah": 81  },
+    { "surah": 5,  "ayah": 23  },
+    { "surah": 8,  "ayah": 2   },
+    { "surah": 9,  "ayah": 51  },
+    { "surah": 11, "ayah": 123 },
+    { "surah": 33, "ayah": 3   },
+    { "surah": 65, "ayah": 3   },
+    { "surah": 39, "ayah": 38  }
+  ],
+  "strength": [
+    { "surah": 2,  "ayah": 153 },
+    { "surah": 2,  "ayah": 286 },
+    { "surah": 3,  "ayah": 139 },
+    { "surah": 8,  "ayah": 60  },
+    { "surah": 16, "ayah": 97  },
+    { "surah": 41, "ayah": 30  },
+    { "surah": 47, "ayah": 7   },
+    { "surah": 94, "ayah": 5   },
+    { "surah": 94, "ayah": 6   }
+  ],
+  "repentance": [
+    { "surah": 2,  "ayah": 222 },
+    { "surah": 3,  "ayah": 135 },
+    { "surah": 4,  "ayah": 110 },
+    { "surah": 11, "ayah": 3   },
+    { "surah": 25, "ayah": 70  },
+    { "surah": 39, "ayah": 53  },
+    { "surah": 42, "ayah": 25  },
+    { "surah": 66, "ayah": 8   },
+    { "surah": 73, "ayah": 20  }
+  ],
+  "peace": [
+    { "surah": 3,  "ayah": 154 },
+    { "surah": 5,  "ayah": 16  },
+    { "surah": 6,  "ayah": 127 },
+    { "surah": 10, "ayah": 62  },
+    { "surah": 13, "ayah": 28  },
+    { "surah": 36, "ayah": 58  },
+    { "surah": 48, "ayah": 4   },
+    { "surah": 89, "ayah": 27  },
+    { "surah": 89, "ayah": 28  }
+  ],
+  "loneliness": [
+    { "surah": 2,  "ayah": 153 },
+    { "surah": 2,  "ayah": 186 },
+    { "surah": 9,  "ayah": 40  },
+    { "surah": 16, "ayah": 128 },
+    { "surah": 40, "ayah": 60  },
+    { "surah": 50, "ayah": 16  },
+    { "surah": 57, "ayah": 4   },
+    { "surah": 58, "ayah": 7   },
+    { "surah": 29, "ayah": 69  }
+  ],
+  "confusion": [
+    { "surah": 1,  "ayah": 6   },
+    { "surah": 2,  "ayah": 2   },
+    { "surah": 4,  "ayah": 174 },
+    { "surah": 6,  "ayah": 125 },
+    { "surah": 16, "ayah": 89  },
+    { "surah": 17, "ayah": 9   },
+    { "surah": 17, "ayah": 82  },
+    { "surah": 39, "ayah": 18  },
+    { "surah": 39, "ayah": 22  }
+  ],
+  "fear": [
+    { "surah": 2,  "ayah": 38  },
+    { "surah": 3,  "ayah": 173 },
+    { "surah": 3,  "ayah": 175 },
+    { "surah": 9,  "ayah": 40  },
+    { "surah": 10, "ayah": 62  },
+    { "surah": 16, "ayah": 97  },
+    { "surah": 20, "ayah": 46  },
+    { "surah": 41, "ayah": 30  },
+    { "surah": 65, "ayah": 3   }
+  ],
+  "joy": [
+    { "surah": 3,  "ayah": 170 },
+    { "surah": 10, "ayah": 58  },
+    { "surah": 12, "ayah": 87  },
+    { "surah": 14, "ayah": 7   },
+    { "surah": 36, "ayah": 55  },
+    { "surah": 39, "ayah": 74  },
+    { "surah": 55, "ayah": 13  },
+    { "surah": 76, "ayah": 22  },
+    { "surah": 98, "ayah": 8   }
+  ]
+}
